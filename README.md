@@ -1,6 +1,6 @@
 # Plateforme sécurisée de gestion des Projets de Fin d'Études (PFE)
 
-**Réalisé par :** OUTAZOULT Imane
+**Réalisé par :** imane06out
 
 Projet individuel réalisé dans le cadre du cycle ingénieur LSI 1, module Développement Web Back-End (PHP 8).
 
